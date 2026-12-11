@@ -40,7 +40,7 @@ namespace cadastro_produtos.Model
             if (dgvListarProdutos.Columns.Contains("Id"))
             {
                 dgvListarProdutos.Columns["Id"].HeaderText = "Código";
-                return;
+                
             }
 
             dgvListarProdutos.Columns["id"].HeaderText = "Código";
@@ -69,6 +69,8 @@ namespace cadastro_produtos.Model
             dgvListarProdutos.Columns["id"].Width = 50;
             dgvListarProdutos.Columns["Nome"].Width = 150;
             dgvListarProdutos.Columns["Ativo"].Width = 80;
+            dgvListarProdutos.Columns["Quantidade"].Width = 65
+                ;
         }
     }
 }
